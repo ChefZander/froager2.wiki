@@ -1,4 +1,3 @@
-# Froager2 Wiki
 #### ContentDB
 [![ContentDB](https://content.minetest.net/packages/Zander_200/froager2/shields/downloads/)](https://content.minetest.net/packages/Zander_200/froager2/)
 
