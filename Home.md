@@ -10,6 +10,7 @@ You can request an update for one or more of the pages on our [Discord Server](h
 - Forge (froager2:forge)
 - Osphor Block (froager2:block_osphor)
 #### Items
+- Fusionator (froager2:fusionator)
 #### Tools
 #### Ores
 #### Biomes
