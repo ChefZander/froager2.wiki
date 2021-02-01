@@ -27,3 +27,5 @@
 #### Ores
 - Red/Green/Blue/Purple Orb Ore (froager2:orb_ore_red, froager2:orb_ore_green, froager2:orb_ore_blue, froager2:orb_ore_purple)
 - Osphor Ore (froager2:ore_osphor)
+#### Biomes
+- Insolated Biome (insolated)
