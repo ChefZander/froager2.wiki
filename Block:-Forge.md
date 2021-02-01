@@ -11,11 +11,11 @@
 
 ### Craft
 This block can be crafted like this:
-X H X
-I I I
-I O I
+- X H X
+- I I I
+- I O I
 
-X = Nothing
-H = Hammer (froager2:hammer)
-I = Steel Block
-O = Oven/Furnace (default:furnace)
+- X = Nothing
+- H = Hammer (froager2:hammer)
+- I = Steel Block
+- O = Oven/Furnace (default:furnace)
